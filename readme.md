@@ -108,6 +108,7 @@ Major SEO platforms that have added AI search optimization capabilities:
 - [GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, $0/month, with visibility scoring, citation analysis, and competitor battlecards.
 
 #### llms.txt Generators
+- [AgentMint AI Visibility Workbench](https://agentmint.net/tools/ai-visibility-workbench/) - Free browser tool that checks pasted HTML, robots.txt and llms.txt and generates llms.txt, JSON-LD and AI crawler rules.
 - [Apify Generator](https://apify.com/jakub.kopecky/llmstxt-generator) - Scraping-based generator.
 - [llmstxtgenerator.org](https://llmstxtgenerator.org/) - Web-based generator.
 - [WordLift Generator](https://wordlift.io/generate-llms-txt/) - WordPress integration.
